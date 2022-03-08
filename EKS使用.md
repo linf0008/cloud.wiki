@@ -12,7 +12,7 @@
     sudo /usr/local/bin/python3.7 awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
     aws --version
 
-Configure credentials
+Configure credentials 使用用户security credentials的Access keys for CLI, SDK, & API access所创建的access key
 
     aws configure
 
@@ -27,3 +27,7 @@ Configure credentials
 更新kubeconfig的context
 
     aws eks --region ap-northeast-1 update-kubeconfig --name pulsar-cluster-1
+
+接下来就可以使用kubectl的命令来查看集群信息
+
+    kubectl get pods
