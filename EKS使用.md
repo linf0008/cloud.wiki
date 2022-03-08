@@ -33,3 +33,7 @@ Configure credentials 使用用户security credentials的Access keys for CLI, SD
 接下来就可以使用kubectl的命令来查看集群信息
 
     kubectl get pods
+
+然后可以在cluster里创建node group，使用以下命令查看node创建情况
+
+  kubectl get nodes --watch
