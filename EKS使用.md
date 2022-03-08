@@ -1,3 +1,5 @@
+首先，使用UI界面创建EKS cluster
+
 下载amazon的kubectl
 
     curl -o kubectl https://amazon-eks.s3.us-west-2.amazonaws.com/1.21.2/2021-07-05/bin/darwin/amd64/kubectl
