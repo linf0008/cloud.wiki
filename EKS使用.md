@@ -1,0 +1,29 @@
+下载amazon的kubectl
+
+    curl -o kubectl https://amazon-eks.s3.us-west-2.amazonaws.com/1.21.2/2021-07-05/bin/darwin/amd64/kubectl
+    chmod +x ./kubectl
+    mkdir -p $HOME/bin && cp ./kubectl $HOME/bin/kubectl && export PATH=$HOME/bin:$PATH
+    kubectl version --short --client
+
+下载aws cli
+
+    curl "https://s3.amazonaws.com/aws-cli/awscli-bundle.zip" -o "awscli-bundle.zip"
+    unzip awscli-bundle.zip
+    sudo /usr/local/bin/python3.7 awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
+    aws --version
+
+Configure credentials
+
+    aws configure
+
+查看集群信息
+
+    aws eks --region ap-northeast-1 describe-cluster --name pulsar-cluster-1
+
+查看集群创建status
+
+    aws eks --region ap-northeast-1 describe-cluster --name pulsar-cluster-1 --query cluster.status
+
+更新kubeconfig的context
+
+    aws eks --region ap-northeast-1 update-kubeconfig --name pulsar-cluster-1
