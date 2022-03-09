@@ -1,4 +1,6 @@
 首先，使用UI界面创建EKS cluster
+或者使用yaml文件创建cluster
+https://aws.amazon.com/cn/blogs/china/in-depth-analysis-and-research-on-service-and-ingress-in-amazon-eks/
 
 下载amazon的kubectl
 
