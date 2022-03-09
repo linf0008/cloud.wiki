@@ -1,3 +1,3 @@
-进入容器
+进入容器 kube-system代表namespace
 
-    kubectl exec -it pulsar pulsar-mini-toolset-0 -- /bin/bash
+    kubectl exec -it -n kube-system pod/aws-node-h5pxm -- /bin/bas
